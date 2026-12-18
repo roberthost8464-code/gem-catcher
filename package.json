@@ -1,0 +1,11 @@
+
+{
+  "name": "gem-catcher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gem Catcher Android game",
+  "scripts": {
+    "build": "echo Build started"
+  }
+}
+￼Enter
