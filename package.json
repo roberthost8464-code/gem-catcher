@@ -5,7 +5,15 @@
   "private": true,
   "description": "Gem Catcher Android game",
   "scripts": {
-    "build": "echo Build started"
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "@capacitor-community/admob": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.11"
   }
 }
 ￼Enter
